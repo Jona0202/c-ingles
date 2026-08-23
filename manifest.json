@@ -1,0 +1,18 @@
+{
+  "name": "Ruta de Inglés Cambridge (A1 → B1)",
+  "short_name": "Inglés Cambridge",
+  "description": "Guía interactiva de inglés con metodología Cambridge, laboratorio de listening y ejercicios autocorregibles.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1D3B2E",
+  "theme_color": "#28513F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

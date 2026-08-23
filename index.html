@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta de Inglés · Método Cambridge (A1 → B1)</title>
+  
+  <!-- PWA meta tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#28513F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="eyebrow">Método Cambridge · Niveles CEFR A1 → B1</div>
+    <h1>Inglés de verdad, sin volver a empezar de cero.</h1>
+    <p class="header-sub">Una ruta de 12 semanas con la lógica de los exámenes Cambridge: gramática esencial, ejercicios autocorregibles con persistencia diaria y un laboratorio de listening para entrenar el oído.</p>
+    
+    <div class="user-stats-bar">
+      <div class="stat-badge" id="streak-badge">🔥 Racha: <b>1 día</b></div>
+      <div class="stat-badge" id="global-stats">🎯 Total completados: <b>0</b></div>
+      <div class="stat-badge">📍 Huancayo / Paccha</div>
+    </div>
+
+    <div class="route">
+      <span class="route-pill"><b>FASE 1</b> · Cimientos (A1+)</span>
+      <span class="route-pill"><b>FASE 2</b> · Comunicación (A2)</span>
+      <span class="route-pill"><b>FASE 3</b> · Autonomía (B1)</span>
+      <span class="route-pill"><b>BONUS</b> · Inglés técnico (software)</span>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <button class="tab active" data-target="plan" type="button">Plan</button>
+    <button class="tab" data-target="f1" type="button">Fase 1</button>
+    <button class="tab" data-target="f2" type="button">Fase 2</button>
+    <button class="tab" data-target="f3" type="button">Fase 3</button>
+    <button class="tab" data-target="lab" type="button">Listening</button>
+    <button class="tab" data-target="tec" type="button">Técnico</button>
+    <button class="tab" data-target="metodo" type="button">Método</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ==================== PLAN ==================== -->
+<section class="panel active" id="plan">
+
+  <div class="card">
+    <div class="part-label">Parte A · El enfoque</div>
+    <h2>Una ruta con la lógica Cambridge, sin volver a las vocales</h2>
+    <p>La metodología Cambridge no enseña listas de palabras sueltas: entrena cinco destrezas a la vez —Reading, Writing, Listening, Speaking y Use of English (gramática y vocabulario en contexto)— y mide el avance con los niveles del Marco Común Europeo (A1, A2, B1…).</p>
+    <p>Esta guía toma esa lógica y la convierte en una ruta de 12 semanas en 3 fases: consolidas la base (A1+), aprendes a comunicarte (A2) y llegas a la autonomía (B1). Cada fase tiene cápsulas de gramática, vocabulario útil y práctica estilo examen que se corrige sola y guarda tu progreso automáticamente.</p>
+    <p>El listening —tu punto débil— no se deja "para después": se entrena todos los días con un método específico que encuentras en la pestaña <strong>Listening</strong>.</p>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Cómo usar la guía</div>
+    <h2>Cuatro instrucciones, nada más</h2>
+    <div class="steps">
+      <div class="step"><div><strong>Empieza en la Fase 1 aunque te parezca fácil.</strong> Consolidar es lo que evita volver a empezar. Si aciertas más del 90% de su práctica a la primera, pasa a la Fase 2.</div></div>
+      <div class="step"><div><strong>Dedica 45–60 minutos al día, 6 días a la semana,</strong> siguiendo la rutina semanal de abajo. La constancia pesa más que la intensidad.</div></div>
+      <div class="step"><div><strong>El listening se entrena a diario, aunque sean 10 minutos.</strong> Usa el laboratorio de dictado de esta guía: ataca exactamente el connected speech.</div></div>
+      <div class="step"><div><strong>Cada 4 semanas, mídete con un sample test oficial gratuito de Cambridge</strong> (A2 Key primero, B1 Preliminary al final). Es tu termómetro real de avance.</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Las 12 semanas</div>
+    <h2>El mapa completo</h2>
+    <div class="table-scroll">
+      <table>
+        <tr><th>Semana</th><th>Foco gramatical</th><th>Meta de listening</th></tr>
+        <tr class="phase-band"><td colspan="3">Fase 1 · Cimientos (A1+)</td></tr>
+        <tr><td class="wk">S1</td><td>Presente simple + rutinas diarias</td><td>Dictado nivel 1: 4 frases al día</td></tr>
+        <tr><td class="wk">S2</td><td>Preguntas (fórmula QUASM) + presente continuo</td><td>1 audio corto con transcripción (BBC 6 Minute English)</td></tr>
+        <tr><td class="wk">S3</td><td>Pasado simple + 25 verbos irregulares clave</td><td>Dictado nivel 1 + shadowing 5 min</td></tr>
+        <tr><td class="wk">S4</td><td>Repaso: there is/are, can, going to</td><td>Sample test A2 Key: Listening Part 1</td></tr>
+        <tr class="phase-band"><td colspan="3">Fase 2 · Comunicación (A2)</td></tr>
+        <tr><td class="wk">S5</td><td>Present perfect (ever / never)</td><td>Dictado nivel 2</td></tr>
+        <tr><td class="wk">S6</td><td>Perfect vs pasado simple · for / since</td><td>Mismo audio: 1.ª vez sin transcripción, 2.ª con ella</td></tr>
+        <tr><td class="wk">S7</td><td>Comparativos y superlativos · will vs going to</td><td>Shadowing 10 min diarios</td></tr>
+        <tr><td class="wk">S8</td><td>Repaso: must / have to · much / many</td><td>Sample test A2 Key: Listening completo</td></tr>
+        <tr class="phase-band"><td colspan="3">Fase 3 · Autonomía (B1)</td></tr>
+        <tr><td class="wk">S9</td><td>Primer condicional · voz pasiva</td><td>Dictado nivel 3</td></tr>
+        <tr><td class="wk">S10</td><td>Segundo condicional · relative clauses</td><td>Podcast de 10 min con el método de 3 pasadas</td></tr>
+        <tr><td class="wk">S11</td><td>used to · present perfect continuous</td><td>Grábate imitando un audio y compárate</td></tr>
+        <tr><td class="wk">S12</td><td>Repaso general + reported speech básico</td><td>Sample test B1 Preliminary: Listening Parts 1–2</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Tu rutina semanal</div>
+    <h2>45–60 minutos al día, con propósito</h2>
+    <div class="table-scroll">
+      <table>
+        <tr><th>Día</th><th>Qué haces</th></tr>
+        <tr><td class="wk">LUN</td><td>Gramática: 1–2 cápsulas de la semana + su práctica estilo examen</td></tr>
+        <tr><td class="wk">MAR</td><td>Listening intensivo: 15 min de dictado en el laboratorio</td></tr>
+        <tr><td class="wk">MIÉ</td><td>Vocabulario: 10 palabras nuevas a tu mazo de Anki + una lectura corta</td></tr>
+        <tr><td class="wk">JUE</td><td>Listening extensivo: 1 audio completo + shadowing</td></tr>
+        <tr><td class="wk">VIE</td><td>Writing: escribe 5–8 frases usando la gramática de la semana</td></tr>
+        <tr><td class="wk">SÁB</td><td>Speaking: grábate 2 minutos hablando + revisa tu cuaderno de errores</td></tr>
+        <tr><td class="wk">DOM</td><td>Descanso (o repaso ligero de Anki)</td></tr>
+      </table>
+    </div>
+    <p class="muted" style="margin-top:12px">Nota cómo el listening aparece dos veces por semana de forma directa, y de fondo en el shadowing y el speaking: es la destreza que más repetición necesita.</p>
+  </div>
+
+</section>
+
+<!-- ==================== FASE 1 ==================== -->
+<section class="panel" id="f1">
+
+  <div class="card">
+    <div class="part-label">Parte A · Qué aprendes</div>
+    <h2>Fase 1 — Cimientos (A1+) · Semanas 1 a 4</h2>
+    <p>Consolidar la base real del idioma: el presente, el pasado y —sobre todo— las preguntas. Si esto queda sólido, nunca más vuelves a empezar de cero.</p>
+    <div class="table-scroll">
+      <table>
+        <tr><td class="wk">GRAMÁTICA</td><td>Presente simple y continuo · preguntas con do/does (fórmula QUASM) · pasado simple · there is/are + some/any · can · going to</td></tr>
+        <tr><td class="wk">FUNCIONES</td><td>Presentarte y presentar a otros · describir tu rutina y tu trabajo · contar qué hiciste ayer · pedir y dar información básica</td></tr>
+        <tr><td class="wk">AL TERMINAR</td><td>Puedes mantener una conversación básica sobre tu vida diaria sin traducir palabra por palabra.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Cápsulas de gramática</div>
+    <h2>Lo esencial, explicado en una tarjeta</h2>
+    <div class="capsules">
+      <div class="capsule"><span class="tag">Cápsula 1</span><h4>Presente simple</h4><div class="rule">Rutinas y verdades generales. Con she / he / it el verbo lleva <strong>-s</strong>; preguntas y negaciones usan do / does.</div><div class="ex">She works here. — Does she work here?<span>Ella trabaja aquí. — ¿Trabaja aquí?</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 2</span><h4>Preguntas: fórmula QUASM</h4><div class="rule"><strong>QU</strong>estion word + <strong>A</strong>uxiliary + <strong>S</strong>ubject + <strong>M</strong>ain verb. Orden fijo, siempre.</div><div class="ex">Where does he live?<span>¿Dónde vive él?</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 3</span><h4>Presente continuo</h4><div class="rule">Lo que pasa ahora mismo: am / is / are + verbo con -ing.</div><div class="ex">I'm studying English right now.<span>Estoy estudiando inglés ahora mismo.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 4</span><h4>Pasado simple</h4><div class="rule">Ayer, la semana pasada: verbo + -ed o forma irregular. Preguntas con did + verbo base.</div><div class="ex">I went to Lima. — Did you go alone?<span>Fui a Lima. — ¿Fuiste solo?</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 5</span><h4>There is / There are</h4><div class="rule">"Hay": is con singular e incontables, are con plural. Some en afirmativas, any en preguntas y negativas.</div><div class="ex">There's some milk. Are there any eggs?<span>Hay leche. ¿Hay huevos?</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 6</span><h4>Futuro con going to</h4><div class="rule">Planes ya decididos: am / is / are + going to + verbo.</div><div class="ex">I'm going to open an online store.<span>Voy a abrir una tienda online.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 7</span><h4>Pronombres objeto</h4><div class="rule">Después del verbo o de una preposición: me, you, him, her, it, us, them.</div><div class="ex">Call me later. — I saw them yesterday.<span>Llámame más tarde. — Los vi ayer.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 8</span><h4>Posesivos</h4><div class="rule">Adjetivos: my, your, his, her, our, their. Pronombres: mine, yours… Y el 's para personas: Ana's phone.</div><div class="ex">That's my car. — That car is mine.<span>Ese es mi carro. — Ese carro es mío.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 9</span><h4>Preposiciones in / on / at</h4><div class="rule">In: meses, años, ciudades. On: días y fechas. At: horas y lugares puntuales.</div><div class="ex">at 7, on Monday, in July<span>a las 7, el lunes, en julio</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 10</span><h4>Question words</h4><div class="rule">What (qué), where (dónde), when (cuándo), who (quién), why (por qué), how (cómo) + how much / how many (cuánto).</div><div class="ex">How much is it? — Where are you from?<span>¿Cuánto cuesta? — ¿De dónde eres?</span></div></div>
+    </div>
+    
+    <figure class="figure">
+      <svg viewBox="0 0 700 190" role="img" aria-label="Linea de tiempo de la Fase 1">
+        <g fill="#A3C1AD"><circle cx="120" cy="55" r="5"/><circle cx="185" cy="55" r="5"/><circle cx="250" cy="55" r="5"/><circle cx="315" cy="55" r="5"/><circle cx="380" cy="55" r="5"/><circle cx="445" cy="55" r="5"/><circle cx="510" cy="55" r="5"/></g>
+        <text x="120" y="34" font-family="IBM Plex Mono, monospace" font-size="11" fill="#28513F">she works · rutina que se repite (presente simple)</text>
+        <line x1="40" y1="120" x2="645" y2="120" stroke="#59605A" stroke-width="2"/>
+        <polygon points="645,114 660,120 645,126" fill="#59605A"/>
+        <text x="52" y="145" font-family="IBM Plex Mono, monospace" font-size="11" fill="#59605A">PASADO</text>
+        <text x="640" y="145" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" fill="#59605A">FUTURO</text>
+        <text x="180" y="126" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#BE4A33">✕</text>
+        <text x="180" y="98" text-anchor="middle" font-family="Spectral, serif" font-size="14" font-style="italic" fill="#20241F">I went</text>
+        <text x="180" y="170" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#BE4A33">ayer · pasado simple</text>
+        <line x1="380" y1="106" x2="380" y2="134" stroke="#20241F" stroke-width="2"/>
+        <circle cx="380" cy="120" r="7" fill="#28513F"/>
+        <text x="380" y="152" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#20241F">AHORA</text>
+        <text x="380" y="170" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#28513F">it is raining · presente continuo</text>
+        <line x1="395" y1="120" x2="590" y2="120" stroke="#28513F" stroke-width="3" stroke-dasharray="7 6"/>
+        <text x="505" y="98" text-anchor="middle" font-family="Spectral, serif" font-size="14" font-style="italic" fill="#20241F">I'm going to travel · plan</text>
+      </svg>
+      <figcaption class="figcap">Mapa visual · cuándo usar cada tiempo de la Fase 1</figcaption>
+    </figure>
+
+    <figure class="figure">
+      <svg viewBox="0 0 700 210" role="img" aria-label="Diagrama de in, on y at">
+        <rect x="30" y="20" width="640" height="175" rx="14" fill="#E9F0EB" stroke="#A3C1AD"/>
+        <text x="50" y="48" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#1D3B2E">IN</text>
+        <text x="82" y="48" font-family="Public Sans, sans-serif" font-size="12.5" fill="#3A403A">meses, años, ciudades, países → in July, in 2026, in Lima</text>
+        <rect x="70" y="63" width="560" height="118" rx="12" fill="#FFFFFF" stroke="#A3C1AD"/>
+        <text x="90" y="90" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#1D3B2E">ON</text>
+        <text x="126" y="90" font-family="Public Sans, sans-serif" font-size="12.5" fill="#3A403A">días y fechas → on Monday, on July 18</text>
+        <rect x="110" y="106" width="480" height="62" rx="10" fill="#FBFCFA" stroke="#28513F" stroke-width="1.5"/>
+        <text x="130" y="130" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#1D3B2E">AT</text>
+        <text x="162" y="130" font-family="Public Sans, sans-serif" font-size="12.5" fill="#3A403A">horas y puntos exactos → at 9 a.m., at home</text>
+        <text x="130" y="154" font-family="Spectral, serif" font-size="13" font-style="italic" fill="#28513F">De lo grande a lo pequeño: el tiempo se encaja.</text>
+      </svg>
+      <figcaption class="figcap">Mapa visual · in → on → at: de lo grande al punto exacto</figcaption>
+    </figure>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Vocabulario clave</div>
+    <h2>12 palabras que usarás desde hoy</h2>
+    <div class="vocab">
+      <div class="vword"><b>get up</b> · <span>levantarse</span></div>
+      <div class="vword"><b>have breakfast</b> · <span>desayunar</span></div>
+      <div class="vword"><b>usually</b> · <span>normalmente</span></div>
+      <div class="vword"><b>early / late</b> · <span>temprano / tarde</span></div>
+      <div class="vword"><b>buy</b> · <span>comprar</span></div>
+      <div class="vword"><b>sell</b> · <span>vender</span></div>
+      <div class="vword"><b>need</b> · <span>necesitar</span></div>
+      <div class="vword"><b>cheap / expensive</b> · <span>barato / caro</span></div>
+      <div class="vword"><b>busy</b> · <span>ocupado</span></div>
+      <div class="vword"><b>customer</b> · <span>cliente</span></div>
+      <div class="vword"><b>price</b> · <span>precio</span></div>
+      <div class="vword"><b>order</b> · <span>pedido</span></div>
+    </div>
+    
+    <h3 style="margin-top: 24px;">Los 25 verbos irregulares clave</h3>
+    <p class="muted">Los que la semana 3 te pide dominar. Léelos en voz alta en tríos (go – went – gone): el ritmo ayuda a memorizarlos.</p>
+    <div class="table-scroll">
+      <table>
+        <tr><th>Base</th><th>Pasado</th><th>Participio</th><th>Español</th></tr>
+        <tr><td class="wk">be</td><td>was / were</td><td>been</td><td>ser / estar</td></tr>
+        <tr><td class="wk">have</td><td>had</td><td>had</td><td>tener</td></tr>
+        <tr><td class="wk">do</td><td>did</td><td>done</td><td>hacer</td></tr>
+        <tr><td class="wk">go</td><td>went</td><td>gone</td><td>ir</td></tr>
+        <tr><td class="wk">get</td><td>got</td><td>got / gotten</td><td>conseguir, recibir</td></tr>
+        <tr><td class="wk">make</td><td>made</td><td>made</td><td>hacer, fabricar</td></tr>
+        <tr><td class="wk">say</td><td>said</td><td>said</td><td>decir</td></tr>
+        <tr><td class="wk">see</td><td>saw</td><td>seen</td><td>ver</td></tr>
+        <tr><td class="wk">come</td><td>came</td><td>come</td><td>venir</td></tr>
+        <tr><td class="wk">take</td><td>took</td><td>taken</td><td>tomar, llevar</td></tr>
+        <tr><td class="wk">know</td><td>knew</td><td>known</td><td>saber, conocer</td></tr>
+        <tr><td class="wk">give</td><td>gave</td><td>given</td><td>dar</td></tr>
+        <tr><td class="wk">find</td><td>found</td><td>found</td><td>encontrar</td></tr>
+        <tr><td class="wk">think</td><td>thought</td><td>thought</td><td>pensar</td></tr>
+        <tr><td class="wk">tell</td><td>told</td><td>told</td><td>contar, decir</td></tr>
+        <tr><td class="wk">buy</td><td>bought</td><td>bought</td><td>comprar</td></tr>
+        <tr><td class="wk">eat</td><td>ate</td><td>eaten</td><td>comer</td></tr>
+        <tr><td class="wk">drink</td><td>drank</td><td>drunk</td><td>beber</td></tr>
+        <tr><td class="wk">sleep</td><td>slept</td><td>slept</td><td>dormir</td></tr>
+        <tr><td class="wk">write</td><td>wrote</td><td>written</td><td>escribir</td></tr>
+        <tr><td class="wk">read</td><td>read</td><td>read</td><td>leer (el pasado suena "red")</td></tr>
+        <tr><td class="wk">speak</td><td>spoke</td><td>spoken</td><td>hablar</td></tr>
+        <tr><td class="wk">leave</td><td>left</td><td>left</td><td>irse, dejar</td></tr>
+        <tr><td class="wk">pay</td><td>paid</td><td>paid</td><td>pagar</td></tr>
+        <tr><td class="wk">meet</td><td>met</td><td>met</td><td>conocer, quedar con</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Práctica estilo examen</div>
+    <h2>Hoja de respuestas · Fase 1</h2>
+    <p>Marca la alternativa (A, B o C), completa los espacios, ordena las frases y corrige errores. La corrección es inmediata, con la explicación de cada respuesta. Tu progreso se guarda automáticamente.</p>
+    <div class="score-bar">
+      <span class="mono" id="score-f1">Aciertos: 0 / 0 · 40 en total</span>
+      <button class="reset-btn" type="button" onclick="resetPhase('f1')">Reiniciar</button>
+    </div>
+    <div id="ex-f1"></div>
+  </div>
+
+</section>
+
+<!-- ==================== FASE 2 ==================== -->
+<section class="panel" id="f2">
+
+  <div class="card">
+    <div class="part-label">Parte A · Qué aprendes</div>
+    <h2>Fase 2 — Comunicación (A2) · Semanas 5 a 8</h2>
+    <p>Pasar de frases sueltas a conversaciones: experiencias, comparaciones, planes y situaciones reales de viaje o compras.</p>
+    <div class="table-scroll">
+      <table>
+        <tr><td class="wk">GRAMÁTICA</td><td>Present perfect (ever/never, for/since) · present perfect vs pasado simple · comparativos y superlativos · will vs going to · must / have to · much / many / a lot of</td></tr>
+        <tr><td class="wk">FUNCIONES</td><td>Contar experiencias · comparar opciones y precios · hacer planes y promesas · desenvolverte comprando o viajando</td></tr>
+        <tr><td class="wk">AL TERMINAR</td><td>Puedes contar tu historia, comparar y hablar del futuro; entiendes conversaciones cotidianas a velocidad tranquila.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Cápsulas de gramática</div>
+    <h2>El corazón del nivel A2</h2>
+    <div class="capsules">
+      <div class="capsule"><span class="tag">Cápsula 1</span><h4>Present perfect</h4><div class="rule">Experiencias sin fecha: have / has + participio. Ever en preguntas, never en negativas.</div><div class="ex">Have you ever been to Cusco?<span>¿Has estado alguna vez en Cusco?</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 2</span><h4>¿Perfect o pasado simple?</h4><div class="rule">Sin tiempo específico → present perfect. Con "yesterday, last week, in 2020" → pasado simple.</div><div class="ex">I've seen it. — I saw it yesterday.<span>Lo he visto. — Lo vi ayer.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 3</span><h4>for / since</h4><div class="rule">For + período (two years). Since + punto de inicio (2020, Monday).</div><div class="ex">I've lived here since 2020.<span>Vivo aquí desde 2020.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 4</span><h4>Comparativos y superlativos</h4><div class="rule">Adjetivos cortos: -er / the -est. Largos: more / the most.</div><div class="ex">easier · the most expensive<span>más fácil · el más caro</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 5</span><h4>will vs going to</h4><div class="rule">Will: decisión en el momento, promesas. Going to: plan ya pensado.</div><div class="ex">I'll help you! — I'm going to travel in July.<span>¡Te ayudo! — Voy a viajar en julio.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 6</span><h4>must / have to</h4><div class="rule">Obligación. Ojo: don't have to = no es necesario (¡no es prohibición!).</div><div class="ex">You must try this. — You don't have to pay now.<span>Tienes que probarlo. — No es necesario pagar ahora.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 7</span><h4>might / could (posibilidad)</h4><div class="rule">Quizá, puede que: might / could + verbo base. Menos seguro que will.</div><div class="ex">It might rain tomorrow.<span>Puede que llueva mañana.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 8</span><h4>Verbo + -ing o + to</h4><div class="rule">Enjoy, love, hate, finish + -ing. Want, need, hope, decide + to + verbo.</div><div class="ex">She enjoys reading. — He wants to rest.<span>Le gusta leer. — Él quiere descansar.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 9</span><h4>too / enough</h4><div class="rule">Too + adjetivo = demasiado. Adjetivo + enough = lo suficientemente.</div><div class="ex">It's too expensive. — It's not big enough.<span>Es demasiado caro. — No es lo bastante grande.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 10</span><h4>Adverbios de modo</h4><div class="rule">Adjetivo + -ly: slowly, easily, carefully. Irregulares: well, fast, hard.</div><div class="ex">She speaks slowly and very well.<span>Habla despacio y muy bien.</span></div></div>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 700 260" role="img" aria-label="Present perfect frente a pasado simple">
+        <line x1="40" y1="60" x2="620" y2="60" stroke="#59605A" stroke-width="2"/>
+        <line x1="560" y1="48" x2="560" y2="72" stroke="#20241F" stroke-width="2"/>
+        <text x="560" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#20241F">AHORA</text>
+        <text x="200" y="66" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#BE4A33">✕</text>
+        <text x="200" y="40" text-anchor="middle" font-family="Spectral, serif" font-size="14" font-style="italic" fill="#20241F">I saw it yesterday.</text>
+        <text x="200" y="90" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#BE4A33">PASADO SIMPLE · momento concreto, ya cerrado</text>
+        <line x1="40" y1="160" x2="620" y2="160" stroke="#59605A" stroke-width="2"/>
+        <line x1="560" y1="148" x2="560" y2="172" stroke="#20241F" stroke-width="2"/>
+        <rect x="180" y="154" width="380" height="12" rx="6" fill="#A3C1AD"/>
+        <circle cx="560" cy="160" r="7" fill="#28513F"/>
+        <text x="370" y="138" text-anchor="middle" font-family="Spectral, serif" font-size="14" font-style="italic" fill="#20241F">I've seen it. · I've lived here…</text>
+        <text x="370" y="188" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1D3B2E">PRESENT PERFECT · toca el presente</text>
+        <line x1="180" y1="214" x2="180" y2="168" stroke="#28513F" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="44" y="232" font-family="IBM Plex Mono, monospace" font-size="10" fill="#28513F">since 2020 · punto de inicio ↗</text>
+        <path d="M 205 205 H 545 M 205 200 v 10 M 545 200 v 10" stroke="#59605A" stroke-width="1.5" fill="none"/>
+        <text x="375" y="248" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#59605A">for six years · todo el período</text>
+      </svg>
+      <figcaption class="figcap">Mapa visual · ¿perfect o pasado? y ¿for o since?</figcaption>
+    </figure>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Vocabulario clave</div>
+    <h2>12 palabras para moverte por el mundo</h2>
+    <div class="vocab">
+      <div class="vword"><b>trip</b> · <span>viaje</span></div>
+      <div class="vword"><b>luggage</b> · <span>equipaje</span></div>
+      <div class="vword"><b>book (v.)</b> · <span>reservar</span></div>
+      <div class="vword"><b>discount</b> · <span>descuento</span></div>
+      <div class="vword"><b>size</b> · <span>talla</span></div>
+      <div class="vword"><b>fit</b> · <span>quedar (ropa)</span></div>
+      <div class="vword"><b>hurt</b> · <span>doler</span></div>
+      <div class="vword"><b>appointment</b> · <span>cita</span></div>
+      <div class="vword"><b>crowded</b> · <span>lleno de gente</span></div>
+      <div class="vword"><b>abroad</b> · <span>en el extranjero</span></div>
+      <div class="vword"><b>on sale</b> · <span>en oferta</span></div>
+      <div class="vword"><b>borrow</b> · <span>pedir prestado</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Práctica estilo examen</div>
+    <h2>Hoja de respuestas · Fase 2</h2>
+    <p>Mismo formato que en el examen A2 Key: alternativas, espacios en blanco, frases para ordenar y errores para corregir.</p>
+    <div class="score-bar">
+      <span class="mono" id="score-f2">Aciertos: 0 / 0 · 40 en total</span>
+      <button class="reset-btn" type="button" onclick="resetPhase('f2')">Reiniciar</button>
+    </div>
+    <div id="ex-f2"></div>
+  </div>
+
+</section>
+
+<!-- ==================== FASE 3 ==================== -->
+<section class="panel" id="f3">
+
+  <div class="card">
+    <div class="part-label">Parte A · Qué aprendes</div>
+    <h2>Fase 3 — Autonomía (B1) · Semanas 9 a 12</h2>
+    <p>Hablar con matices: hipótesis, opiniones, tu trabajo y tus metas. Aquí es donde el inglés empieza a sentirse tuyo.</p>
+    <div class="table-scroll">
+      <table>
+        <tr><td class="wk">GRAMÁTICA</td><td>Primer y segundo condicional · voz pasiva · relative clauses (who/which/that) · used to · present perfect continuous · reported speech básico</td></tr>
+        <tr><td class="wk">FUNCIONES</td><td>Dar opiniones y razones · hablar de hipótesis · describir procesos · contar lo que otros dijeron · hablar de metas y proyectos</td></tr>
+        <tr><td class="wk">AL TERMINAR</td><td>Sostienes conversaciones completas sobre temas cotidianos y de trabajo, y entiendes la mayor parte de un audio claro a velocidad natural.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Cápsulas de gramática</div>
+    <h2>Las estructuras que te dan libertad</h2>
+    <div class="capsules">
+      <div class="capsule"><span class="tag">Cápsula 1</span><h4>Primer condicional</h4><div class="rule">Futuro posible: If + presente, will + verbo.</div><div class="ex">If it rains, we'll stay home.<span>Si llueve, nos quedaremos en casa.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 2</span><h4>Segundo condicional</h4><div class="rule">Hipótesis o situaciones imaginarias: If + pasado, would + verbo.</div><div class="ex">If I had more time, I would travel.<span>Si tuviera más tiempo, viajaría.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 3</span><h4>Voz pasiva</h4><div class="rule">Importa la acción, no quién la hace: be + participio.</div><div class="ex">The store was opened in 2024.<span>La tienda fue abierta en 2024.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 4</span><h4>Relative clauses</h4><div class="rule">Une ideas en una sola frase: who (personas), which (cosas), that (ambas).</div><div class="ex">the customer who always pays on time<span>el cliente que siempre paga puntual</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 5</span><h4>used to</h4><div class="rule">Hábitos del pasado que ya no haces: used to + verbo.</div><div class="ex">I used to play soccer every day.<span>Antes jugaba fútbol todos los días.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 6</span><h4>Present perfect continuous</h4><div class="rule">Duración hasta ahora: have been + verbo con -ing.</div><div class="ex">I've been studying for two hours.<span>Llevo dos horas estudiando.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 7</span><h4>just / already / yet</h4><div class="rule">Just = acabo de. Already = ya (afirmativas). Yet = ya / todavía no (preguntas y negativas, al final).</div><div class="ex">I've just arrived. — Have you eaten yet?<span>Acabo de llegar. — ¿Ya comiste?</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 8</span><h4>Phrasal verbs básicos</h4><div class="rule">Verbo + partícula = nuevo significado: turn on (encender), give up (rendirse), look for (buscar), find out (descubrir).</div><div class="ex">I'm looking for my keys.<span>Estoy buscando mis llaves.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 9</span><h4>Conectores</h4><div class="rule">Because (porque), so (así que), although (aunque), however (sin embargo).</div><div class="ex">It was late, so we left.<span>Era tarde, así que nos fuimos.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 10</span><h4>Reported speech básico</h4><div class="rule">Say / tell + el tiempo retrocede un paso: am → was, will → would, can → could.</div><div class="ex">I'm busy. → She said she was busy.<span>Estoy ocupada. → Dijo que estaba ocupada.</span></div></div>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 700 170" role="img" aria-label="Escala de los condicionales">
+        <defs><linearGradient id="condg" x1="0" x2="1"><stop offset="0" stop-color="#A3C1AD"/><stop offset="1" stop-color="#E8C4B8"/></linearGradient></defs>
+        <rect x="40" y="70" width="620" height="16" rx="8" fill="url(#condg)"/>
+        <text x="40" y="52" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#1D3B2E">REAL / POSIBLE</text>
+        <text x="660" y="52" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#BE4A33">IMAGINARIO</text>
+        <circle cx="170" cy="78" r="9" fill="#28513F"/>
+        <text x="170" y="112" text-anchor="middle" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="#20241F">If it rains, we'll stay home.</text>
+        <text x="170" y="132" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#1D3B2E">1ER CONDICIONAL · if + presente, will</text>
+        <circle cx="530" cy="78" r="9" fill="#BE4A33"/>
+        <text x="530" y="112" text-anchor="middle" font-family="Spectral, serif" font-size="13.5" font-style="italic" fill="#20241F">If I were rich, I would travel.</text>
+        <text x="530" y="132" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#BE4A33">2DO CONDICIONAL · if + pasado, would</text>
+        <text x="350" y="160" text-anchor="middle" font-family="Public Sans, sans-serif" font-size="12" fill="#59605A">La pregunta de siempre: ¿esto puede pasar de verdad… o lo estoy imaginando?</text>
+      </svg>
+      <figcaption class="figcap">Mapa visual · los condicionales son una escala de realidad</figcaption>
+    </figure>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Vocabulario clave</div>
+    <h2>12 palabras para hablar de metas y trabajo</h2>
+    <div class="vocab">
+      <div class="vword"><b>improve</b> · <span>mejorar</span></div>
+      <div class="vword"><b>achieve</b> · <span>lograr</span></div>
+      <div class="vword"><b>skill</b> · <span>habilidad</span></div>
+      <div class="vword"><b>apply for</b> · <span>postular a</span></div>
+      <div class="vword"><b>earn</b> · <span>ganar (dinero)</span></div>
+      <div class="vword"><b>grow</b> · <span>crecer</span></div>
+      <div class="vword"><b>launch</b> · <span>lanzar</span></div>
+      <div class="vword"><b>deadline</b> · <span>fecha límite</span></div>
+      <div class="vword"><b>give up</b> · <span>rendirse</span></div>
+      <div class="vword"><b>succeed</b> · <span>tener éxito</span></div>
+      <div class="vword"><b>develop</b> · <span>desarrollar</span></div>
+      <div class="vword"><b>goal</b> · <span>meta</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Práctica estilo examen</div>
+    <h2>Hoja de respuestas · Fase 3</h2>
+    <p>Nivel B1 Preliminary: condicionales, pasiva y las estructuras que te dan autonomía al hablar.</p>
+    <div class="score-bar">
+      <span class="mono" id="score-f3">Aciertos: 0 / 0 · 40 en total</span>
+      <button class="reset-btn" type="button" onclick="resetPhase('f3')">Reiniciar</button>
+    </div>
+    <div id="ex-f3"></div>
+  </div>
+
+</section>
+
+<!-- ==================== LISTENING ==================== -->
+<section class="panel" id="lab">
+
+  <div class="card">
+    <div class="part-label">Parte A · El diagnóstico</div>
+    <h2>No es tu oído: es el connected speech</h2>
+    <p>Si al leer entiendes pero al escuchar no, el problema no es vocabulario ni "el acento": es que el inglés hablado <strong>une, reduce y borra sonidos</strong>. Estos son los cuatro fenómenos clave:</p>
+    <div class="capsules">
+      <div class="capsule"><span class="tag">Fenómeno 1</span><h4>Weak forms (palabras débiles)</h4><div class="rule">Las palabras de función casi desaparecen: can suena /kən/, to suena /tə/, and suena /ən/.</div><div class="ex">I can go → "I c'n go"<span>La escuchas como una sola sílaba apagada.</span></div></div>
+      <div class="capsule"><span class="tag">Fenómeno 2</span><h4>Linking (palabras unidas)</h4><div class="rule">La consonante final se pega a la vocal siguiente: no hay pausas entre palabras.</div><div class="ex">get up at → "ge-tu-pat"<span>Tres palabras que suenan como una.</span></div></div>
+      <div class="capsule"><span class="tag">Fenómeno 3</span><h4>Contracciones</h4><div class="rule">I have → I've, should have → should've. Si esperas oír las palabras completas, nunca las encontrarás.</div><div class="ex">She should've told me.<span>"Should have" completo casi nunca se dice.</span></div></div>
+      <div class="capsule"><span class="tag">Fenómeno 4</span><h4>Reducciones</h4><div class="rule">going to → gonna, want to → wanna, what are you → whaddaya.</div><div class="ex">What are you doing? → "Whaddaya doing?"<span>Frases enteras comprimidas en dos golpes de voz.</span></div></div>
+    </div>
+    
+    <figure class="figure">
+      <svg viewBox="0 0 700 130" role="img" aria-label="Ejemplo de linking">
+        <text x="120" y="55" text-anchor="middle" font-family="Spectral, serif" font-size="26" fill="#20241F">What</text>
+        <text x="225" y="55" text-anchor="middle" font-family="Spectral, serif" font-size="26" fill="#20241F">do</text>
+        <text x="310" y="55" text-anchor="middle" font-family="Spectral, serif" font-size="26" fill="#20241F">you</text>
+        <text x="400" y="55" text-anchor="middle" font-family="Spectral, serif" font-size="26" fill="#20241F">do?</text>
+        <path d="M 155 62 Q 190 90 205 62" stroke="#BE4A33" stroke-width="2" fill="none"/>
+        <path d="M 243 62 Q 272 90 292 62" stroke="#BE4A33" stroke-width="2" fill="none"/>
+        <path d="M 330 62 Q 355 90 382 62" stroke="#BE4A33" stroke-width="2" fill="none"/>
+        <text x="480" y="55" font-family="IBM Plex Mono, monospace" font-size="16" fill="#59605A">→</text>
+        <text x="510" y="57" font-family="Spectral, serif" font-size="22" font-style="italic" fill="#BE4A33">whaddaya-du</text>
+        <text x="350" y="115" text-anchor="middle" font-family="Public Sans, sans-serif" font-size="12.5" fill="#59605A">Los arcos son el linking: las palabras no terminan, se encadenan. Eso es lo que tu oído aprenderá a cortar.</text>
+      </svg>
+      <figcaption class="figcap">Mapa visual · por qué cuatro palabras suenan como una</figcaption>
+    </figure>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Configuración de Voz</div>
+    <h2>Voz en inglés para tus ejercicios</h2>
+    <div class="lab-controls-bar">
+      <label for="voice-select"><b>Selecciona Voz:</b></label>
+      <select id="voice-select" class="voice-select">
+        <option value="">Cargando voces del sistema…</option>
+      </select>
+      <span class="muted">(Recomendado: Chrome o Edge con voz US Natural)</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Discriminación auditiva</div>
+    <h2>¿Qué oíste exactamente? 8 pares traicioneros</h2>
+    <p>Pulsa <strong>Escuchar</strong> y marca la frase exacta que dijo la voz.</p>
+    <div class="score-bar">
+      <span class="mono" id="score-disc">Oído fino: 0 / 8</span>
+      <button class="reset-btn" type="button" onclick="resetDisc()">Reiniciar</button>
+    </div>
+    <div id="disc-mount"></div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Laboratorio de dictado</div>
+    <h2>Practica aquí: 24 frases, 3 niveles</h2>
+    <p>Pulsa <strong>Escuchar</strong> (o <strong>Lenta</strong> si lo necesitas), escribe lo que oigas y comprueba.</p>
+    <div class="score-bar">
+      <span class="mono" id="score-lab">Frases claras: 0 / 24</span>
+      <button class="reset-btn" type="button" onclick="resetLab()">Reiniciar</button>
+    </div>
+    <div id="lab-mount"></div>
+  </div>
+
+</section>
+
+<!-- ==================== INGLÉS TÉCNICO ==================== -->
+<section class="panel" id="tec">
+
+  <div class="card">
+    <div class="part-label">Parte A · Fase bonus</div>
+    <h2>Inglés técnico para ingeniería de software</h2>
+    <p>El inglés del software tiene sus propias reglas: los commits se escriben en imperativo, la documentación vive en voz pasiva, y medio vocabulario son phrasal verbs e incontables.</p>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Cápsulas técnicas</div>
+    <h2>Las reglas del inglés que se escribe en un repo</h2>
+    <div class="capsules">
+      <div class="capsule"><span class="tag">Cápsula 1</span><h4>Commits en imperativo</h4><div class="rule">Verbo base al inicio, sin -ed ni -ing: Add, Fix, Remove, Update.</div><div class="ex">Add login validation<span>Agrega validación de login (así se titula un commit).</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 2</span><h4>La pasiva vive en la documentación</h4><div class="rule">Importa el sistema, no quién lo hace: is / are + participio.</div><div class="ex">The token is generated at login.<span>El token se genera al iniciar sesión.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 3</span><h4>If = primer condicional</h4><div class="rule">La lógica de tu código ya es gramática inglesa: if + presente, resultado.</div><div class="ex">If the request fails, the system retries.<span>Si la petición falla, el sistema reintenta.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 4</span><h4>Phrasal verbs de dev</h4><div class="rule">Set up (configurar), roll back (revertir), log in / out, shut down (apagar), work around (evadir → workaround).</div><div class="ex">Set up the environment first.<span>Primero configura el entorno.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 5</span><h4>Incontables traicioneros</h4><div class="rule">Code, software, feedback, information, advice: sin plural y sin "a". Se dice a piece of feedback.</div><div class="ex">The code is ready. (✗ codes)<span>El código está listo.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 6</span><h4>Falsos amigos</h4><div class="rule">Actually = en realidad (actualmente = currently). Eventually = finalmente. Library = biblioteca.</div><div class="ex">Actually, the library is outdated.<span>En realidad, la biblioteca está desactualizada.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 7</span><h4>Cómo se reporta un bug</h4><div class="rule">Tres bloques fijos: Steps to reproduce → Expected behavior → Actual behavior.</div><div class="ex">Expected: the form saves. Actual: it crashes.<span>Esperado: el formulario guarda. Real: se cierra.</span></div></div>
+      <div class="capsule"><span class="tag">Cápsula 8</span><h4>La fórmula del standup</h4><div class="rule">Pasado + going to + blocked by: tres tiempos en tres frases.</div><div class="ex">Yesterday I fixed the API. Today I'm going to test it. I'm blocked by the DB migration.<span>Ayer arreglé la API. Hoy voy a probarla. Me bloquea la migración.</span></div></div>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 700 190" role="img" aria-label="Vocabulario de git en un diagrama">
+        <text x="40" y="50" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#1D3B2E">main</text>
+        <line x1="90" y1="60" x2="640" y2="60" stroke="#28513F" stroke-width="3"/>
+        <circle cx="140" cy="60" r="8" fill="#28513F"/>
+        <circle cx="260" cy="60" r="8" fill="#28513F"/>
+        <circle cx="540" cy="60" r="9" fill="#28513F"/>
+        <text x="140" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#59605A">commit</text>
+        <text x="540" y="34" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#1D3B2E">merge (fusión)</text>
+        <path d="M 260 60 C 300 60 300 130 340 130" stroke="#A3C1AD" stroke-width="3" fill="none"/>
+        <line x1="340" y1="130" x2="450" y2="130" stroke="#A3C1AD" stroke-width="3"/>
+        <path d="M 450 130 C 495 130 495 60 540 60" stroke="#A3C1AD" stroke-width="3" fill="none"/>
+        <circle cx="370" cy="130" r="8" fill="#A3C1AD" stroke="#28513F"/>
+        <circle cx="430" cy="130" r="8" fill="#A3C1AD" stroke="#28513F"/>
+        <text x="300" y="164" font-family="IBM Plex Mono, monospace" font-size="11" fill="#59605A">branch (rama) · commits</text>
+        <rect x="470" y="88" width="185" height="30" rx="8" fill="#E9F0EB" stroke="#A3C1AD"/>
+        <text x="562" y="108" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#1D3B2E">pull request → review</text>
+      </svg>
+      <figcaption class="figcap">Mapa visual · el vocabulario de git en una imagen</figcaption>
+    </figure>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Vocabulario del oficio</div>
+    <h2>18 términos que verás todos los días</h2>
+    <div class="vocab">
+      <div class="vword"><b>deploy</b> · <span>desplegar, publicar</span></div>
+      <div class="vword"><b>release</b> · <span>lanzamiento, versión</span></div>
+      <div class="vword"><b>bug / issue</b> · <span>error, incidencia</span></div>
+      <div class="vword"><b>fix</b> · <span>arreglo, arreglar</span></div>
+      <div class="vword"><b>feature</b> · <span>funcionalidad</span></div>
+      <div class="vword"><b>request</b> · <span>petición</span></div>
+      <div class="vword"><b>merge</b> · <span>fusionar</span></div>
+      <div class="vword"><b>branch</b> · <span>rama</span></div>
+      <div class="vword"><b>pull request (PR)</b> · <span>solicitud de cambios</span></div>
+      <div class="vword"><b>review</b> · <span>revisión</span></div>
+      <div class="vword"><b>task</b> · <span>tarea</span></div>
+      <div class="vword"><b>performance</b> · <span>rendimiento</span></div>
+      <div class="vword"><b>database</b> · <span>base de datos</span></div>
+      <div class="vword"><b>server</b> · <span>servidor</span></div>
+      <div class="vword"><b>improvement</b> · <span>mejora</span></div>
+      <div class="vword"><b>source code</b> · <span>código fuente</span></div>
+      <div class="vword"><b>schedule</b> · <span>cronograma, programar</span></div>
+      <div class="vword"><b>support</b> · <span>soporte, atender</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Frases de guerra</div>
+    <h2>Lo que se dice en un equipo de verdad</h2>
+    <div class="vocab">
+      <div class="vword"><b>It works on my machine.</b> · <span>En mi máquina sí funciona.</span></div>
+      <div class="vword"><b>Let me share my screen.</b> · <span>Comparto mi pantalla.</span></div>
+      <div class="vword"><b>I'll look into it.</b> · <span>Lo voy a revisar.</span></div>
+      <div class="vword"><b>Can you push your changes?</b> · <span>¿Puedes subir tus cambios?</span></div>
+      <div class="vword"><b>It's out of scope.</b> · <span>Queda fuera del alcance.</span></div>
+      <div class="vword"><b>Let's take this offline.</b> · <span>Lo vemos aparte, fuera de la reunión.</span></div>
+      <div class="vword"><b>The build is broken.</b> · <span>El build está roto.</span></div>
+      <div class="vword"><b>Any blockers?</b> · <span>¿Algún impedimento?</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte E · Práctica técnica</div>
+    <h2>Hoja de respuestas · Técnico</h2>
+    <div class="score-bar">
+      <span class="mono" id="score-tec">Aciertos: 0 / 0 · 28 en total</span>
+      <button class="reset-btn" type="button" onclick="resetPhase('tec')">Reiniciar</button>
+    </div>
+    <div id="ex-tec"></div>
+  </div>
+
+</section>
+
+<!-- ==================== MÉTODO ==================== -->
+<section class="panel" id="metodo">
+
+  <div class="card">
+    <div class="part-label">Parte A · Las reglas del juego</div>
+    <h2>Cinco reglas de oro</h2>
+    <div class="steps">
+      <div class="step"><div><strong>Constancia gana a intensidad.</strong> 45 minutos diarios valen más que 5 horas el domingo: el idioma se fija por frecuencia, no por heroísmo.</div></div>
+      <div class="step"><div><strong>El error es información.</strong> Ten un cuaderno de errores: cada corrección que anotas (de gramática o de oído) es una fuga tapada.</div></div>
+      <div class="step"><div><strong>Habla desde la semana 1, aunque sea solo.</strong> Descríbete el día en voz alta, grábate. Esperar a "estar listo" es la trampa clásica.</div></div>
+      <div class="step"><div><strong>No traduzcas palabra por palabra.</strong> Aprende en bloques (chunks): "I'm going to…", "Have you ever…?", "I'd like to…". Se entienden y se dicen enteros.</div></div>
+      <div class="step"><div><strong>Mide cada 4 semanas con un sample test oficial.</strong> Es la brújula que te dice si avanzas de verdad o solo acumulas apuntes.</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte B · Material de apoyo</div>
+    <h2>Recursos gratuitos que encajan con esta ruta</h2>
+    <div class="table-scroll">
+      <table>
+        <tr><th>Recurso</th><th>Para qué usarlo</th></tr>
+        <tr><td class="wk">BBC LEARNING ENGLISH</td><td>Listening extensivo con transcripción: los episodios de "6 Minute English" son cortos y graduados (desde la semana 2).</td></tr>
+        <tr><td class="wk">SAMPLE TESTS CAMBRIDGE</td><td>Exámenes de práctica oficiales y gratuitos (A2 Key y B1 Preliminary) para medirte en las semanas 4, 8 y 12. Búscalos como "Cambridge English sample tests".</td></tr>
+        <tr><td class="wk">ESL-LAB.COM</td><td>Listening por niveles con preguntas tipo examen para practicar las 3 pasadas.</td></tr>
+        <tr><td class="wk">YOUTUBE (SUBT. EN)</td><td>Método de 3 pasadas con temas que te gusten: primero con subtítulos en inglés, luego sin ellos.</td></tr>
+        <tr><td class="wk">ANKI</td><td>Repaso espaciado de vocabulario: 10 palabras nuevas al día, 5 minutos de repaso diario.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte C · Cómo hacer que se pegue</div>
+    <h2>Memoria: seis técnicas con respaldo científico</h2>
+    <div class="steps">
+      <div class="step"><div><strong>Repite en el momento justo (repetición espaciada).</strong> Repasa cada tema hoy, mañana, a los 3 días, a la semana y a los 21 días. Cada repaso aplana la curva del olvido.</div></div>
+      <div class="step"><div><strong>Recuerda antes de releer (recuerdo activo).</strong> Antes de abrir una cápsula por segunda vez, di la regla y un ejemplo de memoria, en voz alta.</div></div>
+      <div class="step"><div><strong>Hazlo tuyo (frases propias).</strong> Con cada cápsula escribe 3 frases sobre tu vida real: tu trabajo, tu negocio, tu código.</div></div>
+      <div class="step"><div><strong>Imágenes mentales absurdas (para vocabulario).</strong> Une la palabra nueva a una imagen exagerada.</div></div>
+      <div class="step"><div><strong>Mezcla al repasar (intercalado).</strong> En los repasos salta entre temas en vez de diez seguidos del mismo.</div></div>
+      <div class="step"><div><strong>Duerme y no rompas la cadena.</strong> La memoria se consolida mientras duermes: 30–45 minutos diarios valen más que una maratón el sábado.</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="part-label">Parte D · Tu avance</div>
+    <h2>Checklist de progreso</h2>
+    <p class="muted">Marca tu avance mientras estudias. Tu lista se guarda automáticamente en este dispositivo.</p>
+    <div class="check-list">
+      <label class="check-item"><input type="checkbox"><span>Semanas 1–4 completadas (Fase 1)</span></label>
+      <label class="check-item"><input type="checkbox"><span>Práctica de la Fase 1 con más del 90% de aciertos a la primera</span></label>
+      <label class="check-item"><input type="checkbox"><span>Sample test A2 Key: Listening Part 1 hecho</span></label>
+      <label class="check-item"><input type="checkbox"><span>25 verbos irregulares dominados de memoria</span></label>
+      <label class="check-item"><input type="checkbox"><span>Semanas 5–8 completadas (Fase 2)</span></label>
+      <label class="check-item"><input type="checkbox"><span>Práctica de la Fase 2 con más del 90% de aciertos a la primera</span></label>
+      <label class="check-item"><input type="checkbox"><span>Dictado: niveles 1 y 2 sin errores</span></label>
+      <label class="check-item"><input type="checkbox"><span>Semanas 9–12 completadas (Fase 3)</span></label>
+      <label class="check-item"><input type="checkbox"><span>Sample test B1 Preliminary: Listening hecho</span></label>
+    </div>
+    <div class="progress-note" id="cl-note">0 / 9 completado</div>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="mono">Ruta de Inglés · Método Cambridge</div>
+  <div style="margin-top:6px">Hecha para estudiar un poco cada día desde Huancayo y el mundo.</div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
